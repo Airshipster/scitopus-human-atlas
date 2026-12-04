@@ -50,8 +50,10 @@
 
 ## Авторы и источники
 
-Основа просмотра — [Human Atlas](https://github.com/ashemag/human-atlas) Ashe Magalhaes, распространяемый по лицензии MIT. Модели [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) созданы Database Center for Life Science и распространяются на указанных авторами условиях. SciTopus добавил русский интерфейс, адаптацию управления и ссылки на видео.
+Оригинальное приложение — [Human Atlas](https://github.com/ashemag/human-atlas) Ashe Magalhaes; его код распространяется по [лицензии MIT](https://github.com/ashemag/human-atlas/blob/main/LICENSE). Анатомические модели — [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html), © The Database Center for Life Science, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+SciTopus подготовил русский интерфейс, адаптацию управления и ссылки на справочные материалы и видео. Авторство исходного приложения и модели сохраняется за их авторами.
 
 ## Использование
 
-При использовании сохраняйте авторство и условия исходного приложения и моделей. Адаптацию SciTopus можно использовать с указанием SciTopus и ссылкой на репозиторий; права сторонних авторов действуют отдельно.
+При использовании исходного приложения и моделей сохраняйте их авторство и условия MIT и CC BY 4.0 соответственно. Материалы SciTopus можно использовать и изменять, указав SciTopus как автора и добавив ссылку на этот репозиторий; права и лицензии исходных авторов сохраняются. Подробности — в [лицензии](LICENSE.md) и [уведомлениях](THIRD_PARTY_NOTICES.md).
